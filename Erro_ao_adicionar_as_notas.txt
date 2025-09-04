@@ -1,0 +1,1088 @@
+Launching lib\main.dart on sdk gphone64 x86 64 in debug mode...
+Running Gradle task 'assembleDebug'...
+√  Built build\app\outputs\flutter-apk\app-debug.apk.
+Installing build\app\outputs\flutter-apk\app-debug.apk...
+I/flutter_sqllite( 5660): Late-enabling -Xcheck:jni
+I/flutter_sqllite( 5660): Using CollectorTypeCMC GC.
+W/flutter_sqllite( 5660): Unexpected CPU variant for x86: x86_64.
+W/flutter_sqllite( 5660): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+W/flutter_sqllite( 5660): hiddenapi: Core platform API violation: Ldalvik/system/VMDebug;->setCurrentProcessName(Ljava/lang/String;)V (runtime_flags=0, domain=core-platform) from /system/framework/framework.jar!classes3.dex (domain=platform) using linking
+W/flutter_sqllite( 5660): hiddenapi: Core platform API violation: Ldalvik/system/VMDebug;->setUserId(I)V (runtime_flags=0, domain=core-platform) from /system/framework/framework.jar (domain=platform) using linking
+W/flutter_sqllite( 5660): hiddenapi: Core platform API violation: Ldalvik/system/VMDebug;->addApplication(Ljava/lang/String;)V (runtime_flags=0, domain=core-platform) from /system/framework/framework.jar (domain=platform) using linking
+I/flutter_sqllite( 5660): AssetManager2(0x7dd3d7f0cd98) locale list changing from [] to [en-US]
+I/flutter_sqllite( 5660): AssetManager2(0x7dd3d7f0e9b8) locale list changing from [] to [en-US]
+I/flutter_sqllite( 5660): AssetManager2(0x7dd3d7f0e378) locale list changing from [] to [en-US]
+W/flutter_sqllite( 5660): type=1400 audit(0.0:51): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=32266 scontext=u:r:untrusted_app_32:s0:c216,c256,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.example.flutter_sqllite
+I/flutter_sqllite( 5660): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/flutter_sqllite( 5660): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/flutter_sqllite( 5660): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/flutter_sqllite( 5660): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+Debug service listening on ws://127.0.0.1:56544/ddDIDlrDdY8=/ws
+Syncing files to device sdk gphone64 x86 64...
+I/flutter_sqllite( 5660): Compiler allocated 5106KB to compile void android.view.ViewRootImpl.performTraversals()
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+D/InsetsController( 5660): hide(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:5bfbd0cc: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.buscarTodos (package:flutter_sqllite/database/bd.dart:46:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._refreshTutorial (package:flutter_sqllite/principal.dart:16:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+W/WindowOnBackDispatcher( 5660): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 5660): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 5660): com.example.flutter_sqllite:bb197768: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+D/InsetsController( 5660): Setting requestedVisibleTypes to -1 (was -9)
+I/AssistStructure( 5660): Flattened final assist data: 492 bytes, containing 1 windows, 3 views
+D/InputConnectionAdaptor( 5660): The input method toggled cursor monitoring on
+W/InteractionJankMonitor( 5660): Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.example.flutter_sqllite
+I/ImeTracker( 5660): com.example.flutter_sqllite:bb197768: onShown
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86672, 17997656, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86687, 25682790, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86702, 35060324, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86717, 28547258, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86725, 48516992, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86747, 44002626, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86770, 30012894, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86785, 24661628, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86800, 16151962, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86815, 16246796, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed App frame:UNKNOWN: 3, 86837, 47713530, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:UNKNOWN: 3, 86837, 47713530, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+W/FrameTracker( 5660): Missed SF frame:JANK_COMPOSER, 86845, 37809064, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.flutter_sqllite>
+V/PerfettoTrigger( 5660): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-80
+I/ImeTracker( 5660): com.example.flutter_sqllite:5ba823b1: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:5ba823b1: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:649c7315: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:649c7315: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:60c6ea62: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:60c6ea62: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:c1505354: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:c1505354: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:6b9987d3: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:6b9987d3: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:1a02d9e7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:1a02d9e7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InputConnectionAdaptor( 5660): The input method toggled cursor monitoring on
+I/AssistStructure( 5660): Flattened final assist data: 504 bytes, containing 1 windows, 3 views
+I/ImeTracker( 5660): com.example.flutter_sqllite:f6a8f09d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:f6a8f09d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:67c6e5a4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:67c6e5a4: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:30afa82a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:30afa82a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:f442f686: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:f442f686: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 5660): com.example.flutter_sqllite:b68b9fd8: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5660): show(ime(), fromIme=false)
+I/ImeTracker( 5660): com.example.flutter_sqllite:b68b9fd8: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
+E/SQLiteLog( 5660): (1) near "NOR": syntax error in "CREATE TABLE item (
+E/SQLiteLog( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/SQLiteLog( 5660):     title TEXT,
+E/SQLiteLog( 5660):     description TEXT,
+E/SQLiteLog( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/SQLiteLog( 5660):     )"
+I/flutter ( 5660): error DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )) sql 'CREATE TABLE item (
+I/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+I/flutter ( 5660):     title TEXT,
+I/flutter ( 5660):     description TEXT,
+I/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+I/flutter ( 5660):     )
+I/flutter ( 5660):     ' args [] during open, closing...
+E/flutter ( 5660): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: DatabaseException(near "NOR": syntax error (code 1 SQLITE_ERROR): , while compiling: CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )) sql 'CREATE TABLE item (
+E/flutter ( 5660):     id INTEGER PRIMARY KEY AUTOINCREMENT NOR NULL,
+E/flutter ( 5660):     title TEXT,
+E/flutter ( 5660):     description TEXT,
+E/flutter ( 5660):     createAt TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+E/flutter ( 5660):     )
+E/flutter ( 5660):     ' args []
+E/flutter ( 5660): #0      wrapDatabaseException (package:sqflite/src/exception_impl.dart:11:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #1      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:485:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #2      SqlDb.createTables (package:flutter_sqllite/database/bd.dart:8:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #3      SqlDb.db.<anonymous closure> (package:flutter_sqllite/database/bd.dart:22:9)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #4      SqfliteDatabaseMixin.doOpen.<anonymous closure> (package:sqflite_common/src/database_mixin.dart:1006:19)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #5      SqfliteDatabaseMixinExt._txnTransaction (package:sqflite_common/src/database_mixin.dart:337:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #6      BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #7      SqfliteDatabaseMixin.txnSynchronized (package:sqflite_common/src/database_mixin.dart:517:14)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #8      SqfliteDatabaseMixin.doOpen (package:sqflite_common/src/database_mixin.dart:995:13)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #9      SqfliteDatabaseOpenHelper.openDatabase (package:sqflite_common/src/database.dart:46:7)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #10     SqfliteDatabaseFactoryMixin.openDatabase.<anonymous closure> (package:sqflite_common/src/factory_mixin.dart:112:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #11     ReentrantLock.synchronized.<anonymous closure> (package:synchronized/src/reentrant_lock.dart:37:18)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #12     BasicLock.synchronized (package:synchronized/src/basic_lock.dart:33:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #13     SqlDb.insert (package:flutter_sqllite/database/bd.dart:36:16)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #14     _PrincipalState._addItem (package:flutter_sqllite/principal.dart:99:5)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): #15     _PrincipalState._showForm.<anonymous closure>.<anonymous closure> (package:flutter_sqllite/principal.dart:77:25)
+E/flutter ( 5660): <asynchronous suspension>
+E/flutter ( 5660): 
